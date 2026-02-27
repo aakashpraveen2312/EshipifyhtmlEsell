@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallabox - Conversations</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/assets/css/boradcasthome.css">
+</head>
+<body>
+
+<!-- Icon Rail (expandable) -->
+<div class="icon-rail" id="iconRail">
+
+  <!-- Brand -->
+  <div class="rail-brand" onclick="toggleRail()">
+    <div class="rail-logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    </div>
+    <div class="rail-brand-name">
+      ESHIPIFY
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <div class="rail-nav">
+     <a href="/broadcasthome.html" style="text-decoration:none; color:inherit;">
+
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span class="rail-item-label">Home</span>
+    </div>
+     </a>
+ <a href="/broadcast.html" style="text-decoration:none; color:inherit;">
+  <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+      <polyline points="9 22 9 12 15 12 15 22"/>
+    </svg>
+    <span id="Home" class="rail-item-label">Conversation</span>
+  </div>
+</a>
+
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      <span class="rail-item-label">Contacts</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+      <span class="rail-item-label">Broadcast</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 014-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+      <span class="rail-item-label">Sequence</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+      <span class="rail-item-label">CTX</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5z"/><path d="M19 14l.75 2.25L22 17l-2.25.75L19 20l-.75-2.25L16 17l2.25-.75z"/></svg>
+      <span class="rail-item-label">AI Agents & Bots</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+      <span class="rail-item-label">Commerce</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6"/><rect x="16" y="16" width="6" height="6"/><rect x="2" y="16" width="6" height="6"/><path d="M5 8v4c0 1.1.9 2 2 2h10a2 2 0 002-2V8"/><path d="M12 8v8"/></svg>
+      <span class="rail-item-label">Forms</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/></svg>
+      <span class="rail-item-label">Integrations</span>
+    </div>
+    <div class="rail-item" >
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      <span class="rail-item-label">Analytics</span>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="rail-bottom">
+    <div class="rail-quick-search">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <span class="qs-label">
+        Quick Search
+        <span class="qs-kbd"><kbd>Ctrl</kbd><kbd>+</kbd><kbd>K</kbd></span>
+      </span>
+    </div>
+     <a href="/Settings.html" style="text-decoration:none; color:inherit;">
+    <div class="rail-item"  style="padding: 8px 14px;">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      <span class="rail-item-label">Settings</span>
+    </div>
+    </a>
+    <div class="rail-item"  style="padding: 8px 14px;">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <span class="rail-item-label">Help</span>
+    </div>
+    <div class="rail-profile">
+      <div class="rail-avatar-wrap">
+        <div class="rail-avatar">F</div>
+        <div class="rail-status-dot"></div>
+      </div>
+      <div class="rail-profile-info">
+        <div class="rail-profile-name">FAMEBAZAAR</div>
+        <div class="rail-profile-sub">FAMEBAZAAR</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HOME PAGE -->
+<div class="page home-page active" id="homePage">
+  <div class="home-topbar">
+    <h1>👋 Good morning, FAMEBAZAAR!</h1>
+    <div class="home-topbar-right">
+      <span class="home-topbar-date">Thursday, 26 Feb 2026</span>
+    </div>
+  </div>
+  <div class="home-body">
+
+    <!-- Credits Card (matching screenshot) -->
+    <div>
+      <div class="credits-card">
+        <div class="credits-icon-wrap">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        </div>
+        <div class="credits-info">
+          <div class="credits-title">Eshipify Message Credits</div>
+          <div class="credits-label">Available Balance</div>
+          <div class="credits-amount">₹ 2029.69</div>
+        </div>
+        <button class="add-credits-btn">Add Credits</button>
+      </div>
+    </div>
+
+    <!-- Stats Row -->
+    <!--  <div>
+      <div class="section-title">Today's Overview</div>
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-label">Total Conversations</div>
+          <div class="stat-value">1,422</div>
+          <div class="stat-sub"><span class="stat-up">↑ 12%</span> vs yesterday</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Open</div>
+          <div class="stat-value">284</div>
+          <div class="stat-sub"><span class="stat-up">↑ 8%</span> vs yesterday</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Resolved Today</div>
+          <div class="stat-value">198</div>
+          <div class="stat-sub"><span class="stat-up">↑ 5%</span> vs yesterday</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Unassigned</div>
+          <div class="stat-value">1,422</div>
+          <div class="stat-sub"><span class="stat-down">↑ 3%</span> needs attention</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Avg. Response Time</div>
+          <div class="stat-value">4.2m</div>
+          <div class="stat-sub"><span class="stat-up">↓ 18%</span> improved</div>
+        </div>
+      </div>
+    </div>
+ -->
+   
+ <!-- Quick Actions -->
+    <div>
+      <div class="section-title">Quick Actions</div>
+      <div class="quick-actions">
+        <div class="qa-card" onclick="switchToConversations()">
+          <div class="qa-icon" style="background:#eef1ff;">
+            <svg fill="none" stroke="#4f6ef7" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <div>
+            <div class="qa-label">View Conversations</div>
+            <div class="qa-sub">1,422 unassigned</div>
+          </div>
+        </div>
+        <div class="qa-card">
+          <div class="qa-icon" style="background:#f0fdf4;">
+            <svg fill="none" stroke="#16a34a" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+          </div>
+          <div>
+            <div class="qa-label">New Broadcast</div>
+            <div class="qa-sub">Send to your contacts</div>
+          </div>
+        </div>
+        <div class="qa-card">
+          <div class="qa-icon" style="background:#fff7ed;">
+            <svg fill="none" stroke="#ea580c" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div>
+            <div class="qa-label">Add Contact</div>
+            <div class="qa-sub">Import or create new</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   </div>
+</div>
+
+
+<script>
+function toggleRail() {
+  document.getElementById('iconRail').classList.toggle('expanded');
+}
+
+function showPage(pageId) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(pageId).classList.add('active');
+}
+
+function switchToConversations() {
+  showPage('convsPage');
+  // set Conversations as active rail item
+  document.querySelectorAll('.rail-item').forEach(i => i.classList.remove('active'));
+  document.querySelectorAll('.rail-item')[1].classList.add('active');
+}
+
+function setRailItem(el, pageId) {
+  document.querySelectorAll('.rail-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+  // Map nav items to pages
+  const label = el.querySelector('.rail-item-label')?.textContent?.trim();
+  if (label === 'Home') showPage('homePage');
+  else if (label === 'Conversations') showPage('convsPage');
+  else showPage('convsPage'); // default fallback
+}
+
+function selectConv(el) {
+  document.querySelectorAll('.conv-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+}
+function setNav(el, label) {
+  document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+  const header = document.querySelector('.conv-list-header');
+  if (header && label) header.textContent = label;
+}
+document.querySelector('.reply-input-area').addEventListener('focus', function() {
+  if (!this.innerText.trim()) this.style.color = '#111';
+});
+document.querySelector('.reply-input-area').addEventListener('blur', function() {
+  if (!this.innerText.trim()) this.style.color = 'var(--text-secondary)';
+});
+
+// Wire up rail items with onclick override
+document.querySelectorAll('.rail-item').forEach(el => {
+  el.addEventListener('click', function() { setRailItem(this); });
+});
+</script>
+</body>
+</html>

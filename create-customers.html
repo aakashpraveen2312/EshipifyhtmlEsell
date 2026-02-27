@@ -1,0 +1,277 @@
+<div class="customer-form-page">
+
+    <h4 class="fw-bold mb-4">Create Customer</h4>
+
+    <!-- TABS -->
+    <ul class="nav nav-tabs mb-4" id="custTabs">
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-target="#basicTab" data-bs-toggle="tab">
+                Basic Details
+            </button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link" data-bs-target="#addressTab" data-bs-toggle="tab">
+                Address
+            </button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link" data-bs-target="#gstTab" data-bs-toggle="tab">
+                GST Details
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+
+        <!-- ================= BASIC DETAILS TAB ================= -->
+        <div class="tab-pane fade show active" id="basicTab">
+
+            <div class="card p-4 mb-4 shadow-sm">
+
+                <h6 class="fw-bold mb-3">Basic Information</h6>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-12">
+                        <label class="form-label">Display Name *</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Birthday</label>
+                        <input type="date" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Age</label>
+                        <input type="number" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Religion</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Customer Type</label>
+                        <select class="form-select">
+                            <option>Business</option>
+                            <option>Individual</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Language</label>
+                        <select class="form-select">
+                            <option>English</option>
+                            <option>Tamil</option>
+                            <option>Hindi</option>
+                            <option>Kannada</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Email ID</label>
+                        <input type="email" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Phone Number (+91)</label>
+                        <div class="input-group">
+                            <span class="input-group-text">+91</span>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Customer Credit</label>
+                        <input type="number" class="form-control" placeholder="₹ 0.00">
+                    </div>
+
+                    <div class="col-md-12">
+                        <label class="form-label">Notes</label>
+                        <textarea class="form-control" rows="2"></textarea>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Tag</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Company Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-12">
+                        <label class="form-label">Communication Channels</label>
+                        <div class="d-flex gap-4">
+
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input">
+                                <label class="form-check-label">Email</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input">
+                                <label class="form-check-label">WhatsApp</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input">
+                                <label class="form-check-label">SMS</label>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= ADDRESS TAB ================= -->
+        <div class="tab-pane fade" id="addressTab">
+
+            <div class="card p-4 mb-4 shadow-sm">
+                <h6 class="fw-bold mb-3">Address</h6>
+
+                <div class="row g-3">
+
+                    <div class="col-md-12">
+                        <label class="form-label">Address</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Country</label>
+                        <select class="form-select">
+                            <option>India</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">State</label>
+                        <select class="form-select">
+                            <option>Tamil Nadu</option>
+                            <option>Karnataka</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Pin Code</label>
+                        <input type="text" class="form-control" id="pincode">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Primary Phone Number</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= GST TAB ================= -->
+        <div class="tab-pane fade" id="gstTab">
+
+    <div class="card p-4 shadow-sm">
+
+        <h6 class="fw-bold mb-3">GST & Financial Details</h6>
+
+        <div class="row g-3">
+
+            <!-- PAN -->
+            <div class="col-md-6">
+                <label class="form-label">PAN</label>
+                <input type="text" class="form-control">
+            </div>
+
+            <!-- CURRENCY -->
+            <div class="col-md-6">
+                <label class="form-label">Currency</label>
+                <select class="form-select">
+                    <option>INR - Indian Rupee</option>
+                    <option>USD - US Dollar</option>
+                    <option>EUR - Euro</option>
+                </select>
+            </div>
+
+            <!-- ACCOUNTS RECEIVABLE -->
+            <div class="col-md-6">
+                <label class="form-label">
+                    Accounts Receivable
+                </label>
+                <select class="form-select">
+                    <option>Select an account</option>
+                    <option>Accounts Receivable</option>
+                    <option>Trade Receivables</option>
+                </select>
+            </div>
+
+            <!-- OPENING BALANCE -->
+            <div class="col-md-6">
+                <label class="form-label">Opening Balance</label>
+                <div class="input-group">
+                    <span class="input-group-text">INR</span>
+                    <input type="number" class="form-control" placeholder="0.00">
+                </div>
+            </div>
+
+            <!-- PAYMENT TERMS -->
+            <div class="col-md-6">
+                <label class="form-label">Payment Terms</label>
+                <select class="form-select">
+                    <option>Due on Receipt</option>
+                    <option>Net 7</option>
+                    <option>Net 15</option>
+                    <option>Net 30</option>
+                </select>
+            </div>
+
+            <!-- ENABLE PORTAL -->
+            <div class="col-md-6 d-flex align-items-end">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="portalCheckbox">
+                    <label class="form-check-label ms-1">
+                        Allow portal access for this customer
+                    </label>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    </div>
+
+    <div class="text-end mt-4">
+<button 
+  class="btn btn-outline-secondary me-2"
+  onclick="window.location.href='dashboard.html?page=customers'">
+  Save Details
+</button>
+<button 
+  class="btn btn-outline-secondary me-2"
+  onclick="window.location.href='dashboard.html?page=customers'">
+  Cancel
+</button>
+
+    </div>
+
+</div>

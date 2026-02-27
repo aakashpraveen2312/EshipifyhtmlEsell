@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esell Login</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* ======= SHIPROCKET LOGIN PAGE CLONE ======= */
+
+    body {
+      background: linear-gradient(135deg, #f3e8ff, #0891b2);
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      height: 100vh;
+    }
+
+    .main-wrapper {
+      display: flex;
+      height: 100vh;
+    }
+
+    /* Left side */
+/*    .left-pane {
+      flex: 1;
+      padding-left: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    } */
+
+    /* Left side */
+.left-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;   /* Stack image and title vertically */
+  justify-content: center;  /* Vertical center */
+  align-items: center;      /* Horizontal center */
+  text-align: center;       /* Center text */
+}
+
+  /* Image */
+.left-img {
+  width: 200px;   /* adjust if needed */
+  margin-bottom: 20px;
+}
+
+/* Title */
+.main-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #222;
+}
+
+
+    .purple {
+      color: #0891b2;;
+    }
+
+    /* Right side */
+    .right-pane {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-box {
+      width: 90%;
+      max-width: 420px;
+      background: #fff;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+    }
+
+    .section-label {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .prefix {
+      background: #eee;
+      font-weight: 500;
+    }
+
+    .continue-btn {
+      background: #0891b2;
+      color: white;
+      font-weight: 600;
+      height: 42px;
+      border-radius: 10px;
+      border: none;
+      margin-bottom: 15px;
+    }
+
+    .continue-btn:hover {
+      background: #6924da;
+    }
+
+    .divider {
+      text-align: center;
+      position: relative;
+      margin: 20px 0;
+    }
+
+    .divider span {
+      background: #fff;
+      padding: 0 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .divider::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background: #ccc;
+    }
+
+    .social-btn {
+      background: #fafafa;
+      border: 1px solid #ddd;
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+    }
+
+    .social-btn img {
+      width: 18px;
+    }
+
+    /* Tracking box */
+    .track-box {
+      background: #f4eaff;
+      padding: 18px;
+      border-radius: 12px;
+    }
+
+    .track-title {
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .track-sub {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .track-btn {
+      background:#0891b2;;
+      color: white;
+      border-radius: 8px;
+      border: none;
+      height: 38px;
+    }
+
+    .track-btn:hover {
+      background: #6924da;
+    }
+
+    .franchise-text {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 13px;
+    }
+
+    .purple-link {
+      color: #7c3aed;
+      text-decoration: none;
+    }
+
+    .purple-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px){
+      .main-wrapper {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      .left-pane {
+        text-align: center;
+        padding-left: 0;
+      }
+
+      .left-img {
+        width: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="main-wrapper">
+
+  <!-- LEFT SIDE -->
+  <div class="left-pane">
+
+      <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" class="left-img">
+
+      <h1 class="main-title">
+        We are more than<br>
+        just a <span class="purple">shipping partner</span>
+      </h1>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right-pane">
+
+      <div class="login-box">
+
+          <label class="section-label">FOR BUSINESS</label>
+
+          <div class="input-group mb-3">
+              <span class="input-group-text prefix">+91</span>
+              <input type="text" id="phoneNumber" class="form-control" placeholder="Phone Number">
+          </div>
+
+          <button id="continueBtn" class="continue-btn w-100">Continue</button>
+
+          <div class="divider"><span>OR</span></div>
+
+          <div class="row g-2 mb-3">
+              <div class="col-4">
+                  <button class="social-btn">
+                      <img src="https://cdn-icons-png.flaticon.com/512/281/281764.png"> Google
+                  </button>
+              </div>
+
+              <div class="col-4">
+                  <button class="social-btn">
+                      <img src="https://cdn-icons-png.flaticon.com/512/6125/6125001.png"> Shopify
+                  </button>
+              </div>
+
+              <div class="col-4">
+                  <button class="social-btn">
+                      <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png"> Email
+                  </button>
+              </div>
+          </div>
+
+          <div class="track-box">
+
+              <h6 class="track-title">FOR ORDER TRACKING</h6>
+              <p class="track-sub">Know when your order will arrive</p>
+
+              <input type="text" class="form-control mb-3" placeholder="Mobile Number / Order ID / AWB">
+
+              <button class="track-btn w-100">Track Now</button>
+
+          </div>
+
+          <p class="franchise-text">
+            Are you a logistic provider? 
+            <a href="#" class="purple-link">Request for Franchise</a>
+          </p>
+
+      </div>
+
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById("continueBtn").addEventListener("click", function () {
+  let phone = document.getElementById("phoneNumber").value.trim();
+
+  if (phone.length < 10) {
+    alert("Enter a valid phone number.");
+    return;
+  }
+
+  window.location.href = "broadcasthome.html";
+});
+</script>
+
+</body>
+</html>

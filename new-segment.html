@@ -1,0 +1,139 @@
+<div class="new-segment-page">
+
+    <div class="d-flex justify-content-between mb-4">
+        <h4 class="fw-bold">Create New Segment</h4>
+
+        <button class="btn btn-secondary" onclick="history.back()">
+            <i class="bi bi-arrow-left"></i> Back
+        </button>
+    </div>
+
+    <div class="card p-4 shadow-sm segment-form-card">
+
+        <!-- SEGMENT NAME -->
+        <div class="mb-4">
+            <label class="form-label fw-semibold">Segment Name</label>
+            <input type="text" class="form-control" id="segmentName" placeholder="Enter segment name">
+        </div>
+
+        <!-- FILTERS SECTION -->
+        <label class="form-label fw-semibold">Filters</label>
+
+        <div class="filter-box mb-3">
+            <div class="row g-3">
+
+                <div class="col-md-4">
+                    <label class="form-label">Filter Type</label>
+                    <select class="form-select" id="filterType">
+                        <option value="tag">Tags</option>
+                        <option value="phone">Phone</option>
+                        <option value="email">Email</option>
+                        <option value="city">City</option>
+                        <option value="state">State</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Condition</label>
+                    <select class="form-select" id="filterCondition">
+                        <option value="contains">Contains</option>
+                        <option value="not_contains">Does Not Contain</option>
+                        <option value="is_empty">Is Empty</option>
+                        <option value="not_empty">Is Not Empty</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Value</label>
+                    <input type="text" class="form-control" id="filterValue" placeholder="Enter filter value">
+                </div>
+
+            </div>
+        </div>
+
+       
+
+        <!-- ACTIVE FILTERS LIST -->
+        <div id="filtersList" class="mb-4"></div>
+
+       
+
+        <!-- CREATED BY -->
+        <div class="mb-4">
+            <label class="form-label fw-semibold">Created By</label>
+
+            <div class="d-flex align-items-center gap-2">
+                <img src="https://ui-avatars.com/api/?name=F" class="creator-avatar">
+                <span class="fw-semibold">FAMEBAZAAR</span>
+            </div>
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="text-end mt-4">
+            <button class="btn btn-outline-secondary me-2" onclick="history.back()">Cancel</button>
+            <button class="btn btn-outline-secondary me-2" onclick="history.back()">Save</button>
+        </div>
+
+    </div>
+</div>
+<style>
+    /* NEW SEGMENT PAGE */
+.new-segment-page {
+  padding-top: 20px;
+}
+
+.segment-form-card {
+  border-radius: 12px;
+}
+
+.filter-box {
+  background: #f9faff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.add-filter-btn {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  font-weight: 500;
+  color: #4f46e5;
+}
+
+.add-filter-btn:hover {
+  background: #e0e7ff;
+}
+
+.active-filter {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin: 6px 6px 0 0;
+  padding: 6px 10px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.active-filter i {
+  cursor: pointer;
+  margin-left: 6px;
+  color: #444;
+}
+
+.total-box {
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.creator-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+</style>
+
+
