@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp Templates</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/setting.css">
+</head>
+<body>
+
+<!-- Icon Rail (expandable) -->
+<div class="icon-rail" id="iconRail">
+
+  <!-- Brand -->
+  <div class="rail-brand" onclick="toggleRail()">
+    <div class="rail-logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    </div>
+    <div class="rail-brand-name">
+         ESHIPIFY
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <div class="rail-nav">
+
+
+<a href="/broadcasthome.html" style="text-decoration:none; color:inherit;">
+  <div class="rail-item" onclick="setRailItem(this)">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+      <polyline points="9 22 9 12 15 12 15 22"/>
+    </svg>
+    <span  class="rail-item-label">Home</span>
+  </div>
+</a>
+<a href="/broadcast.html" style="text-decoration:none; color:inherit;">
+    <div class="rail-item active" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      <span id="Home" class="rail-item-label">Conversations</span>
+    </div>
+ </a>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      <span class="rail-item-label">Contacts</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+      <span class="rail-item-label">Broadcast</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 014-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+      <span class="rail-item-label">Sequence</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+      <span class="rail-item-label">CTX</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5z"/><path d="M19 14l.75 2.25L22 17l-2.25.75L19 20l-.75-2.25L16 17l2.25-.75z"/></svg>
+      <span class="rail-item-label">AI Agents & Bots</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+      <span class="rail-item-label">Commerce</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6"/><rect x="16" y="16" width="6" height="6"/><rect x="2" y="16" width="6" height="6"/><path d="M5 8v4c0 1.1.9 2 2 2h10a2 2 0 002-2V8"/><path d="M12 8v8"/></svg>
+      <span class="rail-item-label">Forms</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/></svg>
+      <span class="rail-item-label">Integrations</span>
+    </div>
+    <div class="rail-item" onclick="setRailItem(this)">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      <span class="rail-item-label">Analytics</span>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="rail-bottom">
+    <div class="rail-quick-search">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <span class="qs-label">
+        Quick Search
+        <span class="qs-kbd"><kbd>Ctrl</kbd><kbd>+</kbd><kbd>K</kbd></span>
+      </span>
+    </div>
+   <a href="/Settings.html" style="text-decoration:none; color:inherit;">
+    <div class="rail-item" onclick="setRailItem(this)" style="padding: 8px 14px;">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      <span class="rail-item-label">Settings</span>
+    </div>
+    </a>
+    <div class="rail-item" onclick="setRailItem(this)" style="padding: 8px 14px;">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <span class="rail-item-label">Help</span>
+    </div>
+   <div class="rail-profile">
+      <div class="rail-avatar-wrap">
+        <div class="rail-avatar">F</div>
+        <div class="rail-status-dot"></div>
+      </div>
+      <div class="rail-profile-info">
+        <div class="rail-profile-name">FAMEBAZAAR</div>
+        <div class="rail-profile-sub">FAMEBAZAAR</div>
+      </div>
+    </div>
+      <div class="popup-menu" id="popupMenu">
+    <div class="popup-header">
+      <div class="popup-avatar">F</div>
+      <div>
+        <div class="popup-org-name">FAMEBAZAAR</div>
+        <div class="popup-url">https://www.famebazaar.com/</div>
+      </div>
+    </div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Account Details</div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 12V22H4V12"/><path d="M22 7H2v5h20V7z"/><path d="M12 22V7"/></svg>Subscription</div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>Message credits</div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>AI Wallet</div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>Users, Teams &amp; Roles</div>
+    <hr class="popup-divider">
+    <div class="popup-user-section">
+      <div class="popup-user-av">F</div>
+      <div><div class="popup-user-name">FAMEBAZAAR</div><div class="popup-user-email">famebazaar1@gmail.com</div></div>
+      <span class="owner-badge">Owner</span>
+    </div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</div>
+    <div class="toggle-row">
+      <div class="active-dot"></div>
+      <span class="toggle-label">Active</span>
+      <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="#9ca3af" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div class="toggle-switch"></div>
+    </div>
+    <div class="notif-row">
+      <div class="notif-header">
+        <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="#6b7280" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span class="notif-text">Push Notification</span>
+        <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="#9ca3af" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/></svg>
+        <div class="toggle-switch off"></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;padding-left:25px;margin-top:3px;">
+        <span class="notif-error">Failed please retry?</span>
+        <span class="notif-help">Need Help? &#8599;</span>
+      </div>
+    </div>
+    <div class="popup-item"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notification Settings<svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="#9ca3af" stroke-width="2" style="margin-left:auto;"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <hr class="popup-divider">
+    <div class="popup-item danger" onclick="togglePopup()"><svg class="pi-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>Logout</div>
+  </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- Left nav -->
+<div class="left-nav">
+  <h2>Settings</h2>
+  <div class="nav-item active">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    WhatsApp templates
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+    Canned response
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+    Message tracker
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+    Contact Fields
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    Conversation Fields
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+    Tags
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    WhatsApp Channel
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+    Web-Chat Channel
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    Webhooks
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+    API Keys
+  </div>
+  <div class="nav-item">
+    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+    Activity log
+  </div>
+</div>
+<div id="overlay" onclick="togglePopup()"></div>
+
+<!-- Main -->
+<div class="main">
+  <div class="main-header">
+    <h1>WhatsApp Templates</h1>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <button class="btn-icon">
+        <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+      </button>
+      <button class="btn-primary">
+        <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Create New Template
+      </button>
+    </div>
+  </div>
+
+  <div class="content-area">
+    <!-- Tabs -->
+    <div class="tabs">
+      <div class="tab active">My Templates</div>
+      <div class="tab">Library</div>
+    </div>
+
+    <!-- Alert -->
+    <div class="alert">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div>
+        <div class="alert-title">Template Approval Delays</div>
+        <div class="alert-body">WhatsApp Template approvals from Meta are currently taking longer than usual. Please plan your template submissions in advance for upcoming campaigns. If a template approval takes more than 4 hours, kindly raise a support ticket with our team for assistance.</div>
+      </div>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <div class="view-toggle">
+        <button class="view-btn">
+          <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          List
+        </button>
+        <button class="view-btn active">
+          <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          Grid
+        </button>
+      </div>
+      <div class="search-box">
+        <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" placeholder="Search templates">
+      </div>
+      <div class="spacer"></div>
+      <div class="channel-select">
+        <svg class="wa-icon" width="14" height="14" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        FAME BAZAAR
+        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div style="display:flex;align-items:center;gap:4px;border:1px solid #e5e7eb;border-radius:6px;padding:6px 10px;background:white;font-size:13px;">
+        <span style="color:#6b7280;">Status:</span>
+        <span style="font-weight:500;">All</span>
+        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div style="display:flex;align-items:center;gap:4px;border:1px solid #e5e7eb;border-radius:6px;padding:6px 10px;background:white;font-size:13px;">
+        <span style="color:#6b7280;">Type:</span>
+        <span style="font-weight:500;">All</span>
+        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+
+    <!-- Grid -->
+    <div class="template-grid">
+
+      <!-- Create card -->
+      <div class="create-card">
+        <div class="create-btn">+</div>
+        <div class="create-title">Create new template</div>
+        <div class="create-link">Create new from our library →</div>
+      </div>
+
+      <!-- Card 1: supportticketconfirmat -->
+      <div class="template-card">
+        <div class="card-header">
+          <div class="card-title">supportticketconfirmat...</div>
+          <div class="card-actions">
+            <button class="btn-view">View</button>
+            <button class="dots-btn">⋮</button>
+          </div>
+        </div>
+        <div class="badge-row">
+          <span class="badge active">
+            <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Active
+          </span>
+          <span class="badge-type utility">UTILITY</span>
+        </div>
+        <div class="card-preview">
+          <div class="preview-img-mega">
+            <span>🎄 Christmas New year Pongal<br><span style="font-size:14px;letter-spacing:1px;">MEGA<br>SAREES<br>EXPO</span><br>✨ SPECIAL OFFER</span>
+          </div>
+          <div class="preview-text">Hello <span class="highlight">KARTHI</span><br><br>We are always here to assist you! 👊 Your concern has been Noted, and your Ticket...</div>
+        </div>
+        <div class="card-footer">
+          <span class="lang-badge">en</span>
+          <span class="date-text">12 Dec 2025</span>
+        </div>
+      </div>
+
+
+  
+    </div>
+  </div>
+</div>
+<script>
+
+
+  function togglePopup() {
+    const menu = document.getElementById('popupMenu');
+    const overlay = document.getElementById('overlay');
+    const open = menu.classList.toggle('open');
+    overlay.classList.toggle('open', open);
+  }
+  document.getElementById('dismissBtn').onclick = function() {
+    document.querySelector('.top-banner').style.display = 'none';
+  };
+
+document.getElementById("Home").addEventListener("click", function () {
+
+  window.location.href = "broadcasthome.html";
+});
+
+function toggleRail() {
+  document.getElementById('iconRail').classList.toggle('expanded');
+}
+function setRailItem(el) {
+  document.querySelectorAll('.rail-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+}
+function selectConv(el) {
+  document.querySelectorAll('.conv-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+}
+function setNav(el, label) {
+  document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+  const header = document.querySelector('.conv-list-header');
+  if (header && label) header.textContent = label;
+}
+document.querySelector('.reply-input-area').addEventListener('focus', function() {
+  if (!this.innerText.trim()) this.style.color = '#111';
+});
+document.querySelector('.reply-input-area').addEventListener('blur', function() {
+  if (!this.innerText.trim()) this.style.color = 'var(--text-secondary)';
+});
+
+
+
+
+
+</script>
+
+</body>
+</html>
